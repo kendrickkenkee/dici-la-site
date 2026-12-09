@@ -3,98 +3,403 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>D’ici là · Garder le lien jusqu’aux retrouvailles</title>
-  <meta name="description" content="D’ici là aide un parent éloigné à rester présent pour son enfant entre deux visites : idées pour les appels, histoires, dessins à deux, compte à rebours. Sans compte, sans publicité.">
+  <title>D’ici là · Garder le lien avec son enfant jusqu’aux retrouvailles</title>
+  <meta name="description" content="L’appli des parents qui vivent loin de leur enfant : idées pour les appels, histoires dont il est le héros, dessins à deux en direct, compte à rebours jusqu’à la prochaine visite. Sans compte, sans publicité.">
+  <meta name="theme-color" content="#C8372D">
+  <meta property="og:title" content="D’ici là · Garder le lien jusqu’aux retrouvailles">
+  <meta property="og:description" content="L’appli des parents qui vivent loin de leur enfant. Sans compte, sans publicité.">
+  <meta property="og:image" content="https://dici-la.fr/icone.png">
+  <meta property="og:url" content="https://dici-la.fr/">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="canonical" href="https://dici-la.fr/">
   <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preload" href="polices/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="polices/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="haut">
+  <header class="haut" id="haut">
     <div class="conteneur">
-      <a class="marque" href="index.html"><img src="icone.png" alt="">D’ici là</a>
-      <nav class="menu" aria-label="Menu principal">
-        <a href="index.html" aria-current="page">Accueil</a>
-        <a href="confidentialite.html">Confidentialité</a>
-        <a href="mentions-legales.html">Mentions légales</a>
+      <a class="marque" href="index.html" aria-label="D’ici là, accueil"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="#appli">L’appli</a>
+        <a href="#essayer">Essayer</a>
+        <a href="#donnees">Tes données</a>
+        <a href="#offre">Prix</a>
+        <a href="#questions">Questions</a>
+        <a class="bouton petit" href="#sortie">Être prévenu</a>
       </nav>
     </div>
   </header>
 
-  <main class="conteneur">
-    <div class="accroche">
-      <img src="icone.png" alt="Icône de l’application D’ici là">
-      <h1>D’ici là</h1>
-      <p class="slogan">Garder le lien jusqu’aux retrouvailles.</p>
-      <p>L’application des parents qui vivent loin de leur enfant : entre deux visites, D’ici là t’aide à rester présent, à avoir toujours quelque chose à te dire, et à compter les jours ensemble.</p>
-      <span class="bouton inactif" aria-disabled="true">Bientôt sur Google Play</span>
-      <p class="petit-texte">Sur Android. Sans compte, sans publicité.</p>
-    </div>
-
-    <section aria-labelledby="titre-quoi">
-      <h2 id="titre-quoi">Ce que tu trouves dans l’appli</h2>
-      <div class="grille">
-        <div class="carte">
-          <h3>Pendant l’appel</h3>
-          <ul class="points">
-            <li>Des idées pour lancer la conversation.</li>
-            <li>Une histoire dont ton enfant est le héros, un épisode par appel.</li>
-            <li>Des dessins et des jeux à faire ensemble, sur papier ou sur vos deux téléphones.</li>
+  <main id="contenu">
+    <!-- Héros -->
+    <section class="heros">
+      <div class="conteneur">
+        <div>
+          <span class="tampon entree"><i></i>Bientôt sur Android</span>
+          <h1 class="entree" style="--d:.1s">D’ici <em>là</em>,<br>on reste liés.</h1>
+          <p class="soustitre entree" style="--d:.25s">jusqu’aux retrouvailles
+            <svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9c40-6 80-6 120-2s90 5 174-4"/></svg>
+          </p>
+          <p class="intro entree" style="--d:.35s">L’appli des parents qui vivent loin de leur enfant. Entre deux visites, elle t’aide à rester présent : toujours quelque chose à se dire, des histoires dont il est le héros, des dessins à deux en direct, et les jours qu’on compte ensemble.</p>
+          <div class="actions entree" style="--d:.45s">
+            <a class="bouton" href="#essayer">Essayer ici, tout de suite
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="bouton clair" href="#appli">Voir ce qu’elle fait</a>
+          </div>
+          <ul class="garanties entree" style="--d:.55s">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sans compte</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sans publicité</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>14 jours d’essai offerts</li>
           </ul>
         </div>
-        <div class="carte">
-          <h3>Entre deux appels</h3>
-          <ul class="points">
-            <li>Ta voix qui lit une histoire, les soirs où tu ne peux pas appeler.</li>
-            <li>Une carte, une lettre, une mission par semaine.</li>
-            <li>Un carnet pour noter ce qu’il ou elle te raconte.</li>
-          </ul>
+
+        <div class="scene entree" style="--d:.3s">
+          <div class="halo" aria-hidden="true"></div>
+          <svg class="fil-heros" viewBox="0 0 500 660" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 120C80 60 140 180 90 250s-60 170 40 190 150-90 230-40 70 160 150 170"/></svg>
+
+          <p class="note-main a" aria-hidden="true">Il compte<br>les dodos !
+            <svg viewBox="0 0 70 50"><path d="M6 6c20 2 40 14 52 34m0 0-2-12m2 12-11-4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </p>
+          <p class="note-main b" aria-hidden="true">
+            <svg viewBox="0 0 70 50"><path d="M64 44C46 40 24 30 12 8m0 0 1 12M12 8l11 5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Un dessin à deux,<br>pendant l’appel
+          </p>
+
+          <div class="telephone" role="img" aria-label="Aperçu de l’application D’ici là sur un téléphone">
+            <div class="ecran" aria-hidden="true">
+              <div class="vue active">
+                <div class="barre">Accueil <span>Lina, 7 ans</span></div>
+                <div class="mini rouge">
+                  <div class="etiq">Retrouvailles dans</div>
+                  <div class="gros"><span data-jours-demo>12</span><small>jours</small></div>
+                  <div class="lunes" data-lunes-demo></div>
+                </div>
+                <div class="mini ambre"><div class="etiq">Ce soir</div><p><strong>Prépare ton appel</strong> : une question, un jeu, un épisode de son histoire.</p></div>
+                <div class="mini"><div class="etiq">Carnet</div><p>« Elle a perdu sa première dent ! »</p></div>
+                <div class="onglets-app"><span class="actif"><i></i>Accueil</span><span><i></i>Appel</span><span><i></i>Entre deux</span><span><i></i>Carnet</span><span><i></i>Dates</span></div>
+              </div>
+              <div class="vue">
+                <div class="barre">Mon appel <span>Ce soir</span></div>
+                <div class="mini"><div class="etiq">La question</div><p><strong>Si tu avais un super-pouvoir pour une journée, ce serait lequel ?</strong></p></div>
+                <div class="mini vert"><div class="etiq">Le jeu</div><p>Le mot interdit : le premier qui dit « oui » a perdu.</p></div>
+                <div class="mini ambre"><div class="etiq">Son histoire · épisode 4</div><p>Lina et le phare des étoiles filantes.</p></div>
+                <div class="onglets-app"><span><i></i>Accueil</span><span class="actif"><i></i>Appel</span><span><i></i>Entre deux</span><span><i></i>Carnet</span><span><i></i>Dates</span></div>
+              </div>
+              <div class="vue">
+                <div class="barre">Dessiner <span>En direct</span></div>
+                <div class="feuille">
+                  <svg viewBox="0 0 240 300">
+                    <path d="M40 220h160" stroke="#2F7D5B"/>
+                    <path d="M70 220v-70l50-40 50 40v70z" stroke="#C8372D"/>
+                    <path d="M108 220v-38h24v38" stroke="#2A1E17"/>
+                    <path d="M190 60a22 22 0 1 1-1 0m-1-22v-10m30 32h10m-50 0h-10m42-22 7-7m-7 51 7 7" stroke="#B7791F"/>
+                  </svg>
+                </div>
+                <div class="qui"><span><i style="background:#C8372D"></i>Toi</span><span><i style="background:#2F7D5B"></i>Lina</span></div>
+              </div>
+            </div>
+            <div class="points-vues" role="group" aria-label="Changer d’écran">
+              <button type="button" aria-current="true" aria-label="Écran 1 : accueil"></button>
+              <button type="button" aria-current="false" aria-label="Écran 2 : préparer l’appel"></button>
+              <button type="button" aria-current="false" aria-label="Écran 3 : dessiner ensemble"></button>
+            </div>
+          </div>
         </div>
-        <div class="carte">
-          <h3>Jusqu’aux retrouvailles</h3>
-          <ul class="points">
-            <li>Un compte à rebours jusqu’à la prochaine visite.</li>
-            <li>Un calendrier des visites et des vacances scolaires.</li>
-            <li>Les dépenses, la fiche de ton enfant et les documents au même endroit.</li>
-          </ul>
+      </div>
+    </section>
+
+    <!-- Chiffres -->
+    <section class="conteneur apparait" aria-label="L’appli en chiffres">
+      <div class="chiffres">
+        <div class="chiffre"><b data-compte="1200">1 200</b><span>idées d’appel, classées par âge et par passion</span></div>
+        <div class="chiffre"><b data-compte="365">365</b><span>histoires, une pour chaque soir de l’année</span></div>
+        <div class="chiffre"><b data-compte="6">6</b><span>enfants maximum suivis dans la même appli</span></div>
+        <div class="chiffre"><b>0</b><span>compte à créer, zéro publicité</span></div>
+      </div>
+    </section>
+
+    <!-- Moments -->
+    <section class="section" id="appli">
+      <div class="conteneur">
+        <span class="surtitre apparait">Ce qu’elle fait pour toi</span>
+        <h2 class="apparait">Trois moments, <em>un seul fil.</em></h2>
+        <p class="chapeau apparait">La distance, ce n’est pas que les kilomètres. C’est l’appel où on ne sait plus quoi se dire, les soirs sans voix, les semaines qui s’étirent. D’ici là t’accompagne à chaque moment.</p>
+
+        <div class="moments">
+          <article class="moment">
+            <div class="dessin apparait" aria-hidden="true">
+              <svg viewBox="0 0 400 320">
+                <rect class="trait" x="56" y="70" width="92" height="170" rx="18"/>
+                <rect class="trait" x="252" y="70" width="92" height="170" rx="18"/>
+                <path class="trait-r" d="M148 160c40-50 64 40 104-10"/>
+                <path class="trait" d="M70 40h70a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-44l-16 14v-14h-10a12 12 0 0 1-12-12V52a12 12 0 0 1 12-12z"/>
+                <path class="trait-r" d="M200 120c-6-6-16-1-11 7l11 9 11-9c5-8-5-13-11-7z"/>
+                <circle class="trait-r" cx="102" cy="150" r="20"/>
+                <path class="trait" d="M278 190c10 14 30 14 40 0M282 140h6m24 0h6"/>
+              </svg>
+            </div>
+            <div class="apparait" style="--d:.1s">
+              <span class="num">01 —</span>
+              <h3>Pendant l’appel</h3>
+              <ul>
+                <li>Chaque soir, « Prépare mon appel » : une question, un jeu, un rituel, une histoire.</li>
+                <li>Une histoire dont ton enfant est le héros, un épisode à chaque appel.</li>
+                <li>Des dessins et des jeux à faire ensemble, sur papier ou sur vos deux téléphones.</li>
+              </ul>
+              <span class="bulle">Fini les « ça va ? — oui. »</span>
+            </div>
+          </article>
+
+          <article class="moment">
+            <div class="dessin apparait" aria-hidden="true">
+              <svg viewBox="0 0 400 320">
+                <path class="trait" d="M260 60a50 50 0 1 0 46 70 40 40 0 0 1-46-70z"/>
+                <rect class="trait" x="60" y="150" width="170" height="110" rx="10"/>
+                <path class="trait" d="M60 160l85 60 85-60"/>
+                <path class="trait-r" d="M145 214c-10-10-26-2-18 12l18 16 18-16c8-14-8-22-18-12z"/>
+                <path class="trait-r" d="M280 200v40m20-55v70m20-50v30m20-45v60"/>
+                <path class="trait" d="M90 70l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/>
+              </svg>
+            </div>
+            <div class="apparait" style="--d:.1s">
+              <span class="num">02 —</span>
+              <h3>Entre deux appels</h3>
+              <ul>
+                <li>« Ma voix ce soir » : ton histoire enregistrée, pour les soirs où tu ne peux pas appeler.</li>
+                <li>Une carte, une lettre, une mission par semaine.</li>
+                <li>Un carnet pour noter ce qu’il ou elle te raconte, et le relire avant d’appeler.</li>
+              </ul>
+              <span class="bulle">Ta voix, même quand tu n’es pas là.</span>
+            </div>
+          </article>
+
+          <article class="moment">
+            <div class="dessin apparait" aria-hidden="true">
+              <svg viewBox="0 0 400 320">
+                <rect class="trait" x="70" y="60" width="260" height="210" rx="16"/>
+                <path class="trait" d="M70 110h260M130 40v40m140-40v40"/>
+                <path class="trait" d="M100 140l20 20m0-20-20 20M160 140l20 20m0-20-20 20M220 140l20 20m0-20-20 20M280 140l20 20m0-20-20 20M100 200l20 20m0-20-20 20M160 200l20 20m0-20-20 20"/>
+                <circle class="trait-r" cx="230" cy="210" r="22"/>
+                <path class="trait-r" d="M290 210c-8-8-20-2-14 9l14 12 14-12c6-11-6-17-14-9z"/>
+              </svg>
+            </div>
+            <div class="apparait" style="--d:.1s">
+              <span class="num">03 —</span>
+              <h3>Jusqu’aux retrouvailles</h3>
+              <ul>
+                <li>Un compte à rebours jusqu’à la prochaine visite, en jours ou en dodos.</li>
+                <li>Le calendrier des visites et des vacances scolaires.</li>
+                <li>Les dépenses, la fiche de ton enfant et les documents rangés au même endroit.</li>
+              </ul>
+              <span class="bulle">Plus que 12 dodos…</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section aria-labelledby="titre-pour-qui">
-      <div class="carte">
-        <h2 id="titre-pour-qui">Pour qui ?</h2>
-        <p>Pour tous les parents éloignés de leur enfant : parents séparés, militaires, soignants, routiers, travailleurs en déplacement… L’appli est faite pour le parent adulte. L’enfant n’a rien à installer et n’a pas de compte.</p>
+    <!-- Démo dessin -->
+    <section class="section atelier" id="essayer" aria-labelledby="titre-atelier">
+      <div class="conteneur">
+        <span class="surtitre apparait">Essaie, là, tout de suite</span>
+        <h2 id="titre-atelier" class="apparait">Dessiner ensemble, <em>chacun chez soi.</em></h2>
+        <p class="chapeau apparait">Chacun son tour, chacun sur son téléphone : celui qui a le crayon dessine, l’autre voit le trait arriver en direct. Puis « J’ai fini, à toi ! » et la main passe. Dans l’appli, ça marche pareil pendant l’appel, même à 800 km.</p>
+
+        <div class="duo apparait">
+          <div class="poste">
+            <header><span><i style="background:#C8372D"></i>Ton téléphone</span><span class="etat" data-etat="0"></span></header>
+            <canvas data-feuille="0" aria-label="Feuille de dessin : ton téléphone. Dessine avec la souris ou le doigt."></canvas>
+          </div>
+          <svg class="lien-duo" viewBox="0 0 120 80" aria-hidden="true"><path d="M4 40c30-30 82 30 112 0"/></svg>
+          <div class="poste">
+            <header><span><i style="background:#2F7D5B"></i>Le téléphone de Lina</span><span class="etat" data-etat="1"></span></header>
+            <canvas data-feuille="1" aria-label="Feuille de dessin : le téléphone de ton enfant. Dessine avec la souris ou le doigt."></canvas>
+          </div>
+        </div>
+
+        <div class="outils" role="group" aria-label="Couleur du crayon">
+          <button class="couleur" type="button" style="--c:#C8372D" data-couleur="#C8372D" aria-pressed="true" aria-label="Rouge"></button>
+          <button class="couleur" type="button" style="--c:#2F7D5B" data-couleur="#2F7D5B" aria-pressed="false" aria-label="Vert"></button>
+          <button class="couleur" type="button" style="--c:#B7791F" data-couleur="#B7791F" aria-pressed="false" aria-label="Jaune"></button>
+          <button class="couleur" type="button" style="--c:#2B6CB0" data-couleur="#2B6CB0" aria-pressed="false" aria-label="Bleu"></button>
+          <button class="couleur" type="button" style="--c:#2A1E17" data-couleur="#2A1E17" aria-pressed="false" aria-label="Noir"></button>
+          <button class="bouton petit" type="button" data-passer>J’ai fini, à toi !</button>
+          <button class="bouton petit clair" type="button" data-effacer>Nouvelle feuille</button>
+        </div>
+        <p class="astuce">Rien n’est enregistré ni envoyé : cette démo fonctionne seulement dans ta page.</p>
       </div>
     </section>
 
-    <section aria-labelledby="titre-donnees">
-      <div class="carte encadre">
-        <h2 id="titre-donnees">Tes données restent sur ton téléphone</h2>
-        <p>Pas de compte, pas de publicité. Ce que tu écris est rangé dans l’appli, sur ton téléphone, et n’est jamais envoyé à l’éditeur. Seule la feuille de dessin partagée passe par Internet, chiffrée, et seulement quand tu l’ouvres.</p>
-        <p><a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+    <!-- Compte à rebours -->
+    <section class="section" aria-labelledby="titre-rebours">
+      <div class="conteneur rebours">
+        <div>
+          <span class="surtitre apparait">À toi de jouer</span>
+          <h2 id="titre-rebours" class="apparait">Combien de <em>dodos</em> avant de se revoir&nbsp;?</h2>
+          <p class="chapeau apparait">Pour un enfant, « dans trois semaines » ne veut rien dire. Des dodos, des lunes qu’on barre une à une, ça se comprend. C’est ce que l’appli affiche, et ce que tu peux lui envoyer chaque soir.</p>
+        </div>
+        <div class="calcul apparait" style="--d:.1s">
+          <label for="date-visite">La prochaine visite, c’est le…</label>
+          <input type="date" id="date-visite">
+          <div class="resultat" aria-live="polite">
+            <span class="nombre" data-nombre>12</span><span class="unite" data-unite>dodos</span>
+            <p data-phrase>avant de se retrouver.</p>
+            <div class="nuits" data-nuits aria-hidden="true"></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section aria-labelledby="titre-offre">
-      <div class="carte">
-        <h2 id="titre-offre">Gratuit, avec un abonnement Plus</h2>
-        <p>Une partie de l’appli est gratuite, sans limite de durée. Le reste fait partie de l’abonnement Plus, vendu par Google Play, avec un essai offert à l’installation. Sans abonnement, tu passes simplement à la version gratuite : rien n’est prélevé.</p>
+    <!-- Pour qui -->
+    <section class="section pourqui" aria-labelledby="titre-pourqui">
+      <div class="conteneur">
+        <span class="surtitre apparait">Pour qui ?</span>
+        <h2 id="titre-pourqui" class="apparait">Pour tous les parents <em>qui manquent</em> à quelqu’un.</h2>
+        <ul class="pastilles apparait">
+          <li>Parents séparés</li>
+          <li>Militaires</li>
+          <li>Soignants de nuit</li>
+          <li>Routiers</li>
+          <li>Travailleurs en déplacement</li>
+          <li>Marins</li>
+          <li>Parents expatriés</li>
+        </ul>
+        <p class="chapeau apparait">L’appli est faite pour le parent adulte. Ton enfant n’a rien à installer et n’a pas de compte : il dessine, écoute et compte les jours avec toi, pendant vos appels.</p>
       </div>
     </section>
 
-    <section aria-labelledby="titre-contact">
-      <div class="carte">
-        <h2 id="titre-contact">Une question, une idée ?</h2>
-        <p>Écris-nous : <a href="mailto:kblarochefoucauldimmobilier@gmail.com">kblarochefoucauldimmobilier@gmail.com</a></p>
+    <!-- Données -->
+    <section class="section" id="donnees" aria-labelledby="titre-donnees">
+      <div class="conteneur">
+        <span class="surtitre apparait">Tes données</span>
+        <h2 id="titre-donnees" class="apparait">Ce qui est à toi <em>reste chez toi.</em></h2>
+        <div class="donnees">
+          <article class="garde apparait">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M9 41c2-9 8-13 15-13s13 4 15 13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M6 6l36 36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Pas de compte</h3>
+            <p>Pas d’inscription, pas d’e-mail, pas de mot de passe. Tu ouvres l’appli et c’est parti.</p>
+          </article>
+          <article class="garde apparait" style="--d:.1s">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><rect x="19" y="20" width="10" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 20v-3a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+            <h3>Tout reste sur ton téléphone</h3>
+            <p>Carnet, dates, documents, enregistrements : rien n’est envoyé à l’éditeur. Jamais.</p>
+          </article>
+          <article class="garde apparait" style="--d:.2s">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c8-14 24-14 32 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 26l-6 8h8m24-8 6 8h-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+            <h3>Le dessin, chiffré</h3>
+            <p>Seule la feuille de dessin partagée passe par Internet, chiffrée, et seulement quand tu l’ouvres.</p>
+          </article>
+        </div>
+        <p class="apparait" style="margin-top:26px"><a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+      </div>
+    </section>
+
+    <!-- Offre -->
+    <section class="section" id="offre" aria-labelledby="titre-offre">
+      <div class="conteneur">
+        <span class="surtitre apparait">Combien ça coûte ?</span>
+        <h2 id="titre-offre" class="apparait">Gratuit pour commencer, <em>Plus pour tout ouvrir.</em></h2>
+        <div class="offres">
+          <article class="offre apparait">
+            <h3>Gratuit</h3>
+            <p class="prix">Sans limite de durée</p>
+            <ul>
+              <li>Le compte à rebours jusqu’aux retrouvailles</li>
+              <li>Une idée d’appel par semaine</li>
+              <li>Trois histoires</li>
+              <li>Tes cinq dernières notes du carnet</li>
+            </ul>
+            <p class="pied">Toutes tes notes restent gardées dans ton téléphone.</p>
+          </article>
+          <article class="offre plus apparait" style="--d:.1s">
+            <span class="ruban">14 jours offerts</span>
+            <h3>Plus</h3>
+            <p class="prix">Abonnement au mois ou à l’année, via Google Play</p>
+            <ul>
+              <li>« Prépare mon appel » chaque soir</li>
+              <li>Les 1 200 idées par âge et par passion</li>
+              <li>Les 365 histoires, et celle dont ton enfant est le héros</li>
+              <li>Dessiner ensemble, la mission de la semaine, la carte du jour</li>
+              <li>« Ma voix ce soir » pour les soirs sans appel</li>
+              <li>Tout le carnet, la lettre du mois, le livre de l’année</li>
+              <li>Jusqu’à 6 enfants, l’organisation et le récapitulatif PDF</li>
+            </ul>
+            <p class="pied">L’essai démarre à l’installation. Sans abonnement à la fin, tu passes simplement à la version gratuite : rien n’est prélevé.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="section" id="questions" aria-labelledby="titre-faq">
+      <div class="conteneur">
+        <span class="surtitre apparait">Questions</span>
+        <h2 id="titre-faq" class="apparait">Ce qu’on nous <em>demande souvent.</em></h2>
+        <div class="faq apparait">
+          <details>
+            <summary>Mon enfant doit-il installer l’appli ?</summary>
+            <div class="reponse">Non. L’appli est pour toi. Pour dessiner à deux sur vos deux téléphones, l’autre téléphone (celui de ton ado, ou de l’autre parent) ouvre simplement le lien que tu lui envoies, dans son navigateur : rien à installer, pas de compte.</div>
+          </details>
+          <details>
+            <summary>Faut-il créer un compte ?</summary>
+            <div class="reponse">Non, jamais. Pas d’e-mail, pas de mot de passe. Tout ce que tu écris reste rangé dans l’appli, sur ton téléphone.</div>
+          </details>
+          <details>
+            <summary>Ça marche sur iPhone ?</summary>
+            <div class="reponse">L’appli sort sur Android, via Google Play. Le lien de la feuille de dessin partagée, lui, s’ouvre sur n’importe quel téléphone, iPhone compris.</div>
+          </details>
+          <details>
+            <summary>Que se passe-t-il à la fin des 14 jours d’essai ?</summary>
+            <div class="reponse">Rien n’est prélevé automatiquement. Si tu ne prends pas l’abonnement Plus, l’appli passe en version gratuite et tu gardes toutes tes notes.</div>
+          </details>
+          <details>
+            <summary>J’ai plusieurs enfants, ça marche ?</summary>
+            <div class="reponse">Oui. Avec Plus, tu peux suivre jusqu’à 6 enfants, chacun avec ses dates, ses histoires et son carnet.</div>
+          </details>
+          <details>
+            <summary>Une association peut-elle l’offrir à des parents ?</summary>
+            <div class="reponse">Oui, l’appli accepte des codes qui ouvrent Plus pour une durée donnée. Écris-nous pour en parler.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final -->
+    <section class="final" id="sortie" aria-labelledby="titre-final">
+      <div class="conteneur">
+        <span class="surtitre apparait">Bientôt</span>
+        <h2 id="titre-final" class="apparait">La distance ne change pas <em>l’amour</em>.<br>Elle change la façon de le montrer.</h2>
+        <div class="actions apparait">
+          <span class="play" aria-disabled="true">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M7 4.5v19a1 1 0 0 0 1.5.9l16-9.5a1 1 0 0 0 0-1.8l-16-9.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
+            <span><small>Bientôt sur</small><strong>Google Play</strong></span>
+          </span>
+          <a class="bouton" href="mailto:kblarochefoucauldimmobilier@gmail.com?subject=Pr%C3%A9viens-moi%20de%20la%20sortie%20de%20D%E2%80%99ici%20l%C3%A0&body=Bonjour%2C%0A%0AJe%20voudrais%20%C3%AAtre%20pr%C3%A9venu%20quand%20D%E2%80%99ici%20l%C3%A0%20sortira%20sur%20Google%20Play.%0A%0AMerci%20!">Préviens-moi à la sortie</a>
+        </div>
+        <p class="contact apparait">Une question, une idée ? <a href="mailto:kblarochefoucauldimmobilier@gmail.com">kblarochefoucauldimmobilier@gmail.com</a></p>
       </div>
     </section>
   </main>
 
   <footer class="bas">
     <div class="conteneur">
-      <span>D’ici là · Kendrick BOLNET, entrepreneur individuel</span>
-      <span><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></span>
+      <div>
+        <a class="marque" href="index.html"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+        <p style="margin:10px 0 0">Kendrick BOLNET, entrepreneur individuel.</p>
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <a href="index.html#appli">L’appli</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mailto:kblarochefoucauldimmobilier@gmail.com">Contact</a>
+      </nav>
     </div>
   </footer>
+
+  <script src="site.js" defer></script>
 </body>
 </html>

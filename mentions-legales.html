@@ -7,15 +7,19 @@
   <meta name="description" content="Mentions légales du site et de l’application D’ici là.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#C8372D">
 </head>
 <body>
-  <header class="haut">
+  <header class="haut" id="haut">
     <div class="conteneur">
-      <a class="marque" href="index.html"><img src="icone.png" alt="">D’ici là</a>
-      <nav class="menu" aria-label="Menu principal">
-        <a href="index.html">Accueil</a>
+      <a class="marque" href="index.html" aria-label="D’ici là, accueil"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html#appli">L’appli</a>
+        <a href="index.html#essayer">Essayer</a>
         <a href="confidentialite.html">Confidentialité</a>
         <a href="mentions-legales.html" aria-current="page">Mentions légales</a>
+        <a class="bouton petit" href="index.html#sortie">Être prévenu</a>
       </nav>
     </div>
   </header>
@@ -43,6 +47,7 @@
         <dt>Nom de domaine</dt><dd>Enregistré auprès de Ligne Web Services (LWS), 10 rue Penthièvre, 75008 Paris, France · <a href="https://www.lws.fr">www.lws.fr</a></dd>
         <dt>Application</dt><dd>Les données saisies dans l’application restent sur le téléphone de l’utilisateur et ne sont hébergées nulle part. Seul le relais de la feuille de dessin partagée est en ligne ; son hébergeur sera indiqué ici à sa mise en service.</dd>
         <dt>Paiement</dt><dd>L’abonnement Plus est vendu et encaissé par Google Play.</dd>
+        <dt>Polices d’écriture</dt><dd>Fraunces, Nunito et Caveat, sous licence SIL Open Font License 1.1 (licences dans le dossier <a href="polices/LICENCE-fraunces.txt">polices</a> du site).</dd>
       </dl>
     </div>
 
@@ -66,9 +71,19 @@
 
   <footer class="bas">
     <div class="conteneur">
-      <span>D’ici là · Kendrick BOLNET, entrepreneur individuel</span>
-      <span><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></span>
+      <div>
+        <a class="marque" href="index.html"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+        <p style="margin:10px 0 0">Kendrick BOLNET, entrepreneur individuel.</p>
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <a href="index.html#appli">L’appli</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mailto:kblarochefoucauldimmobilier@gmail.com">Contact</a>
+      </nav>
     </div>
   </footer>
+
+  <script src="site.js" defer></script>
 </body>
 </html>

@@ -7,15 +7,19 @@
   <meta name="description" content="Politique de confidentialité de l’application D’ici là : pas de compte, pas de publicité, tes données restent sur ton téléphone.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#C8372D">
 </head>
 <body>
-  <header class="haut">
+  <header class="haut" id="haut">
     <div class="conteneur">
-      <a class="marque" href="index.html"><img src="icone.png" alt="">D’ici là</a>
-      <nav class="menu" aria-label="Menu principal">
-        <a href="index.html">Accueil</a>
+      <a class="marque" href="index.html" aria-label="D’ici là, accueil"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html#appli">L’appli</a>
+        <a href="index.html#essayer">Essayer</a>
         <a href="confidentialite.html" aria-current="page">Confidentialité</a>
         <a href="mentions-legales.html">Mentions légales</a>
+        <a class="bouton petit" href="index.html#sortie">Être prévenu</a>
       </nav>
     </div>
   </header>
@@ -90,6 +94,7 @@
     <div class="carte">
       <h2>Ce site</h2>
       <p>Ce site ne dépose aucun cookie, n’utilise aucun outil de mesure d’audience et ne contient aucune publicité. Comme pour tout site Internet, son hébergeur peut enregistrer techniquement l’adresse IP des visiteurs.</p>
+      <p>Les démonstrations de la page d’accueil (dessin à deux, compte à rebours) fonctionnent uniquement dans ton navigateur : rien n’est enregistré ni envoyé. Les polices d’écriture sont hébergées sur ce site même, sans appel à un service extérieur.</p>
     </div>
 
     <div class="carte">
@@ -101,9 +106,19 @@
 
   <footer class="bas">
     <div class="conteneur">
-      <span>D’ici là · Kendrick BOLNET, entrepreneur individuel</span>
-      <span><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></span>
+      <div>
+        <a class="marque" href="index.html"><img src="icone.png" alt="" width="38" height="38">D’ici là</a>
+        <p style="margin:10px 0 0">Kendrick BOLNET, entrepreneur individuel.</p>
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <a href="index.html#appli">L’appli</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mailto:kblarochefoucauldimmobilier@gmail.com">Contact</a>
+      </nav>
     </div>
   </footer>
+
+  <script src="site.js" defer></script>
 </body>
 </html>
