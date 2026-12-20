@@ -60,3 +60,11 @@ Pense à le prévenir : « Demain je ne pourrai pas t'appeler, mais je t'ai lais
 Il n'y a pas de bonne durée. Cinq minutes suffisent souvent. Mieux vaut une histoire courte qu'il écoute jusqu'au bout qu'une longue qu'il interrompt. Et s'il s'endort pendant l'appel, c'est que tout s'est bien passé.
 
 Pour d'autres idées d'appel, lis [20 jeux à faire en appel vidéo avec un enfant](jeux-appel-video-enfant.html) et [50 questions à poser à son enfant au téléphone](questions-a-poser-enfant-telephone.html).
+
+## Une histoire prête chaque soir, même sans toi
+
+Trouver une nouvelle histoire tous les soirs, ce n'est pas simple. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) en propose à lire à ton enfant : trois dans la version gratuite, et 365 avec Plus, une pour chaque soir de l'année. Plus ajoute six feuilletons dont ton enfant est le héros, à lire épisode par épisode : de quoi lui donner envie d'attendre l'appel du lendemain.
+
+Pour les soirs où tu ne peux pas appeler, Plus a aussi « Ma voix ce soir » : tu enregistres ton histoire à l'avance, et ta voix est là au moment du coucher.
+
+L'appli n'a besoin d'aucun compte et n'affiche aucune publicité. Rien à installer chez ton enfant : c'est toi qui lis, depuis ton téléphone.

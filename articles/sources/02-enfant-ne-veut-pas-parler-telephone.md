@@ -75,3 +75,11 @@ Certains soirs, ça ne passe pas. Ne le reproche pas à ton enfant, ne lui fais 
 ## Et si ça dure ?
 
 Si ton enfant refuse les appels pendant longtemps, ou semble triste ou inquiet, parles-en avec un professionnel de l'enfance (médecin, psychologue, personnel de son école). Ces idées aident à rendre l'appel plus vivant ; elles ne remplacent pas l'avis de quelqu'un qui connaît ton enfant.
+
+## Avoir toujours quelque chose de prêt
+
+Un appel qui tourne court, c'est souvent un appel où on arrive les mains vides. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) a été fait pour ces soirs-là. La version gratuite te donne une idée d'appel par semaine, adaptée à l'âge de ton enfant. Avec Plus, « Prépare mon appel » te propose chaque soir une question, un petit jeu, un rituel et une histoire, choisis selon son âge et ses passions.
+
+Pour occuper ses mains pendant l'appel (l'idée n°1 de cet article), Plus permet aussi de dessiner ensemble sur une même feuille, ou de jouer au morpion, au 4 à la suite, à la mémoire ou aux dames, chacun sur son téléphone. Son téléphone n'a rien à installer : il ouvre simplement un lien.
+
+Et les soirs où ça ne passe pas, le carnet t'aide à noter ce qu'il t'a dit, pour rebondir dessus la fois suivante.

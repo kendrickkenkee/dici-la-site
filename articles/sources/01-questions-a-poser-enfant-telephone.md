@@ -94,3 +94,11 @@ Certains soirs, rien ne passe. Ton enfant est fatigué, il est au milieu d'un je
 > **Une astuce :** note ses réponses. Ce qu'il te raconte mardi, tu pourras lui en reparler vendredi (« Alors, ton copain Lucas, il a retrouvé sa trousse ? »). Rien ne montre mieux à un enfant que tu l'écoutes vraiment. On en parle dans l'article [Se souvenir de ce que son enfant raconte](carnet-souvenirs-enfant.html).
 
 Pour aller plus loin, lis aussi [Mon enfant ne veut pas me parler au téléphone : 12 idées pour que l'appel dure](enfant-ne-veut-pas-parler-telephone.html).
+
+## Et si tu manques d'idées un soir ?
+
+Trouver une bonne question chaque soir, c'est facile la première semaine. Au bout d'un mois, on tourne en rond. C'est exactement pour ça que [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) existe. Tu indiques l'âge de ton enfant, et l'appli te propose une idée d'appel : une question, un petit jeu ou un rituel adaptés à son âge. La version gratuite t'en donne une par semaine, sans limite de durée.
+
+Avec Plus, « Prépare mon appel » t'en propose une chaque soir, parmi 3 600 idées classées par âge et par passion : dinosaures, foot, danse, jeux vidéo… Tu l'ouvres trente secondes avant d'appeler, et tu sais quoi dire.
+
+Et pour te souvenir de ses réponses, il y a le carnet : tu y notes ce qu'il t'a raconté, et tu le relis avant le prochain appel. Pas de compte, pas de publicité, et ce que tu écris reste dans ton téléphone.

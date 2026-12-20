@@ -60,3 +60,11 @@ Pour les occasions importantes, pense à envoyer bien en avance, surtout en déc
 Prends en photo les lettres que tu envoies et les dessins que tu reçois. Dans quelques années, ce sera le récit de votre lien, de loin, et un très beau souvenir à partager avec lui.
 
 > **À retenir :** pas besoin d'être un écrivain. Quelques lignes sincères, ton écriture, son prénom sur l'enveloppe : c'est tout ce qu'il faut.
+
+## Ne plus chercher quoi écrire
+
+Le plus dur dans une lettre, c'est souvent de savoir quoi raconter. Si tu notes au fil des appels ce que ton enfant te dit, tu as déjà la matière. C'est ce que permet le carnet de [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) : la version gratuite garde tes cinq dernières notes, et Plus ouvre tout le carnet, la lettre du mois et le livre de l'année, pour garder une trace de tout ce qu'il te raconte.
+
+Pour les enveloppes du compte à rebours (l'idée n°7), l'appli compte pour toi les jours ou les dodos jusqu'aux retrouvailles, gratuitement.
+
+Et quand une lettre ne suffit pas, « Ma voix ce soir », dans Plus, permet d'enregistrer ta voix pour son coucher. Ce que tu écris reste dans ton téléphone : pas de compte, pas de publicité.

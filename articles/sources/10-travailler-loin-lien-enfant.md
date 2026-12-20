@@ -54,3 +54,11 @@ Après une semaine sur la route ou des mois en mission, le retour est un moment 
 ## Pour toi aussi
 
 Vivre loin des siens pour le travail pèse aussi sur le parent. Garde ses dessins dans la cabine, ses messages vocaux sur ton téléphone, une photo dans ton portefeuille. Et si la distance devient trop lourde à porter, parles-en : à un proche, à un collègue qui vit la même chose, ou à un professionnel.
+
+## Préparer l'appel en 30 secondes, depuis la cabine
+
+Après dix heures de route ou une journée de chantier, chercher quoi dire à son enfant, c'est la dernière chose qu'on a envie de faire. C'est pour ça que [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) a été pensé. Une fois garé, tu ouvres l'appli : avec Plus, « Prépare mon appel » te propose une question, un petit jeu, un rituel adaptés à son âge et une histoire. Trente secondes, et tu appelles. La version gratuite te donne une idée par semaine.
+
+Le carnet garde ce qu'il t'a raconté, pour lui en reparler le lendemain. Le compte à rebours, gratuit, compte les jours ou les dodos jusqu'à ton retour.
+
+Et pour les soirs où le travail t'empêche d'appeler, « Ma voix ce soir », dans Plus, permet d'enregistrer ton histoire à l'avance. Sans compte, sans publicité.

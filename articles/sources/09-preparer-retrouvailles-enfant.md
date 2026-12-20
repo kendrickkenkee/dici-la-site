@@ -55,3 +55,11 @@ C'est souvent le plus dur, pour lui comme pour toi.
 5. **Fais court au moment de partir.** Un au revoir long et triste est plus difficile pour un enfant qu'un au revoir tendre et rapide.
 
 > **À retenir :** les retrouvailles parfaites n'existent pas. Ce qui compte, c'est que ton enfant sente que tu es content de le voir, que tu ne le juges pas pour ses humeurs, et que le lien continue après ton départ.
+
+## Arriver aux retrouvailles avec tout en tête
+
+Le jour J, se souvenir de son copain, de son spectacle ou de sa dent qui bougeait change tout. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) a un carnet pour noter ce que ton enfant te raconte au fil des appels, et le relire avant de le revoir. La version gratuite garde tes cinq dernières notes à portée de main ; Plus ouvre tout le carnet, la lettre du mois et le livre de l'année.
+
+Le compte à rebours jusqu'aux retrouvailles, en jours ou en dodos, est gratuit : il aide ton enfant à voir le jour approcher. Et après le départ, vous pouvez lancer ensemble le suivant.
+
+Tout reste dans ton téléphone : pas de compte, pas de publicité, rien à installer chez ton enfant.

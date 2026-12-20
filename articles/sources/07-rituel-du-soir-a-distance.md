@@ -56,3 +56,11 @@ Il y aura des soirs où tu ne pourras pas appeler : service de nuit, décalage h
 - **Laisse une trace.** Un petit mot écrit, une carte postale, un dessin à ouvrir ce soir-là. Voir [Écrire à son enfant quand on vit loin](lettre-colis-enfant.html).
 
 > **À retenir :** un rituel n'a pas besoin d'être original. Il a seulement besoin d'être le vôtre, et de revenir.
+
+## Un rituel prêt chaque soir
+
+Inventer un rituel, c'est simple. Le tenir tous les soirs, c'est plus dur, surtout fatigué. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) peut t'y aider. Avec Plus, « Prépare mon appel » te propose chaque soir une question, un petit jeu, un rituel adapté à l'âge de ton enfant et une histoire : tu n'as plus qu'à choisir. La version gratuite donne une idée par semaine.
+
+Le compte à rebours jusqu'aux retrouvailles, en jours ou en dodos, peut devenir la fin de votre rituel : « Plus que six dodos ! ». Il est gratuit.
+
+Et pour les soirs sans appel, « Ma voix ce soir », dans Plus, garde ta voix au rendez-vous : tu enregistres ton histoire ou ta phrase de bonne nuit, et il l'écoute au coucher. Sans compte, sans publicité, rien à installer chez lui.

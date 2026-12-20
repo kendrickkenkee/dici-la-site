@@ -59,3 +59,11 @@ Un compte à rebours marche encore mieux quand les jours d'attente ont du sens :
 ## Et après le grand jour ?
 
 Une fois les retrouvailles arrivées, profite. Et quand vient le moment de se quitter, lancez ensemble le prochain compte à rebours, si la date est connue. Savoir quand on se reverra rend le départ un peu plus doux. On en parle dans [Préparer les retrouvailles avec son enfant](preparer-retrouvailles-enfant.html).
+
+## Le compte à rebours dans ta poche
+
+Pour toi aussi, voir les jours baisser aide. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) a un compte à rebours jusqu'à la prochaine visite, en jours ou en dodos. Il est dans la version gratuite, sans limite de durée. Chaque soir au téléphone, tu peux dire à ton enfant combien de dodos il reste, ou le lui montrer en appel vidéo.
+
+L'appli garde aussi le calendrier des visites et des vacances scolaires, pour ne pas te tromper de date avant de l'annoncer.
+
+Et pour remplir l'attente, elle propose des idées d'appel adaptées à son âge : une par semaine en gratuit, une chaque soir avec Plus. Pas de compte, pas de publicité, et rien à installer chez ton enfant.

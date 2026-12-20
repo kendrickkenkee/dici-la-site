@@ -68,3 +68,11 @@ Si tu vis ou travailles dans un autre fuseau horaire :
 Ça arrivera. Le plus important : **préviens**, si possible à l'avance, pour qu'il n'attende pas pour rien. Un message vocal, une histoire enregistrée, un petit mot : il sentira que tu as pensé à lui. Et le lendemain, commence l'appel par un « Je suis content de t'entendre, hier tu m'as manqué ».
 
 > **À retenir :** le bon moment, c'est celui où ton enfant peut vraiment être là. Cherchez-le ensemble, gardez-le régulier, et préviens quand il change.
+
+## Être prêt au bon moment
+
+Trouver le bon créneau, c'est une chose. Être prêt quand il arrive, c'en est une autre. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) t'aide à préparer l'appel en trente secondes, juste avant de composer le numéro : une idée d'appel adaptée à l'âge de ton enfant, une par semaine en gratuit, une chaque soir avec Plus grâce à « Prépare mon appel ».
+
+Pour les soirs où l'horaire tombe à l'eau (service de nuit, décalage horaire), « Ma voix ce soir », dans Plus, permet d'enregistrer ton histoire à l'avance pour qu'il l'écoute au coucher.
+
+L'appli garde aussi le calendrier des visites et des vacances scolaires, et un compte à rebours jusqu'aux retrouvailles. Pas de compte, pas de publicité, rien à installer chez ton enfant.

@@ -56,3 +56,11 @@ Avec le temps, ton carnet devient un vrai trésor : le récit de son enfance vue
 Ce que ton enfant te confie est précieux. Garde ton carnet dans un endroit où toi seul y as accès, et réfléchis avant de le partager. Certaines choses sont des confidences : il te les a dites à toi.
 
 > **À retenir :** se souvenir, c'est une façon d'être présent. Quelques mots notés après chaque appel suffisent à montrer à ton enfant que tu l'écoutes vraiment.
+
+## Le carnet dans D'ici là
+
+Le carnet est au cœur de [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app). Après l'appel, tu notes en quelques mots ce que ton enfant t'a raconté. Avant le suivant, tu relis. La version gratuite garde tes cinq dernières notes à portée de main, sans limite de durée ; Plus ouvre tout le carnet, la lettre du mois et le livre de l'année.
+
+Ce que tu y écris reste dans ton téléphone. Il n'y a pas de compte à créer, pas de publicité, et rien n'est envoyé ailleurs. Pour changer de téléphone, une sauvegarde protégée par un mot de passe que toi seul connais permet de tout retrouver.
+
+Et si tu manques d'idées pour rebondir, l'appli propose aussi des idées d'appel selon l'âge : une par semaine en gratuit, une chaque soir avec Plus.

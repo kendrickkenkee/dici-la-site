@@ -62,3 +62,11 @@ Pour un enfant, avoir deux Noëls est une chance. Quand vous vous reverrez, orga
 Noël loin de son enfant, c'est dur. Ne reste pas seul si tu peux l'éviter : des amis, de la famille, des collègues dans la même situation. Prépare-toi un moment à toi le jour J. Et garde en tête que ton enfant, lui, se souviendra que tu as été là à ta façon.
 
 > **À retenir :** ce qui compte pour un enfant à Noël, ce n'est pas que tout le monde soit dans la même pièce. C'est de sentir que tous ceux qu'il aime pensent à lui.
+
+## Être là chaque soir jusqu'à Noël
+
+Un calendrier de l'Avent au téléphone demande une idée par soir. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) peut te la donner : avec Plus, « Prépare mon appel » te propose chaque soir une question, un petit jeu, un rituel et une histoire adaptés à l'âge de ton enfant. La version gratuite en propose une par semaine. L'appli a aussi des idées pour Noël et les autres fêtes.
+
+Si tu ne peux pas appeler le soir du réveillon, « Ma voix ce soir », dans Plus, permet d'enregistrer une histoire de Noël qu'il écoutera au coucher.
+
+Et le compte à rebours, gratuit, compte les jours ou les dodos jusqu'à vos retrouvailles, et donc jusqu'à votre deuxième Noël. Sans compte, sans publicité, rien à installer chez ton enfant.

@@ -62,3 +62,11 @@ Avec un enfant de 2 à 5 ans, **trois à dix minutes** suffisent souvent. Un app
 Ne le force pas. Dis-lui bonjour de loin (« Coucou mon cœur, je pense à toi, je te rappelle demain ! »), et raccroche gentiment. Il a entendu ta voix, c'est déjà beaucoup. Demain sera peut-être un meilleur jour.
 
 > **À retenir :** à cet âge, ce qui reste, ce n'est pas ce que vous vous êtes dit. C'est ta voix qui revient, souvent, toujours gentille. C'est comme ça que se construit le lien.
+
+## Pour les tout-petits, du concret
+
+Avec un enfant de 2 à 5 ans, l'idée qui marche est souvent la plus simple. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) trie ses idées d'appel par âge, dès les plus petits. La version gratuite t'en donne une par semaine ; avec Plus, « Prépare mon appel » t'en propose une chaque soir, avec aussi une histoire courte à lui lire.
+
+Pour l'aider à comprendre quand vous allez vous revoir, l'appli a un compte à rebours jusqu'aux retrouvailles, en jours ou en dodos. Il est compris dans la version gratuite. Tu peux lui dire chaque soir combien de dodos il reste.
+
+Et pour les soirs où tu ne peux pas appeler, « Ma voix ce soir », dans Plus, permet d'enregistrer ton histoire pour qu'il l'écoute au coucher. Pas de compte, pas de publicité, rien à installer chez lui.

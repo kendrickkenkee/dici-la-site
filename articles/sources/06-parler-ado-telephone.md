@@ -63,3 +63,11 @@ D'autres idées dans [50 questions à poser à son enfant au téléphone](questi
 ## Quand s'inquiéter ?
 
 Un ado qui se renferme un peu, c'est courant. Un ado qui semble très triste, qui ne parle plus à personne ou change beaucoup de comportement, c'est autre chose. Dans ce cas, n'hésite pas à en parler avec un professionnel : médecin, infirmière scolaire, psychologue.
+
+## Des idées qui parlent à un ado
+
+Avec un ado, ce qui marche, c'est de parler de ce qui l'intéresse vraiment. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) a des idées d'appel prévues pour les ados, et avec Plus, triées par passion : jeux vidéo, sport, mangas… Tu choisis ce qu'il aime, et l'appli te propose de quoi lancer la conversation sans que ça ressemble à un interrogatoire.
+
+Plus propose aussi des jeux de plateau à deux téléphones (morpion, 4 à la suite, mémoire, dames) : une partie de dames de dix minutes, c'est parfois plus facile qu'un appel. Son téléphone ouvre simplement un lien, sans rien installer.
+
+Et le carnet t'aide à te souvenir de son match, de son contrôle, de la série qu'il t'a conseillée. Ce que tu y écris reste dans ton téléphone. La version gratuite donne une idée d'appel par semaine, sans limite de durée.

@@ -81,3 +81,11 @@ Lancez ensemble un compte à rebours jusqu'à ce jour-là. Voir [Compter les dod
 > **À retenir :** ton enfant ne se souviendra pas de la taille du cadeau. Il se souviendra que tu as pensé à lui, que tu étais là à ta façon, et que vous avez fêté ensemble, même de loin.
 
 Pour Noël, on a rassemblé d'autres idées dans [Noël loin de son enfant : idées pour être là quand même](noel-loin-de-son-enfant.html).
+
+## Des idées de fête prêtes à l'emploi
+
+Trouver la bonne idée pour un anniversaire à distance, surtout la veille, ce n'est pas évident. [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) propose des idées pour les fêtes et les anniversaires, triées selon l'âge de ton enfant. Et le compte à rebours, gratuit, peut compter les dodos jusqu'à votre deuxième fête ensemble.
+
+Pour le livre de l'année (l'idée n°10), le carnet est ton meilleur allié : tu y notes ses mots drôles et ce qu'il te raconte au fil des mois. Avec Plus, tu as tout le carnet, la lettre du mois et le livre de l'année.
+
+Et si tu ne peux pas appeler le soir même, « Ma voix ce soir », dans Plus, te permet d'enregistrer une histoire ou un message pour son coucher. Sans compte, sans publicité, rien à installer chez lui.
