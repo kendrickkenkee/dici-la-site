@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /articles/sources/
+Disallow: /outils/
+
+Sitemap: https://dici-la.fr/sitemap.xml
