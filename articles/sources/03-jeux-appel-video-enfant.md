@@ -113,6 +113,6 @@ Le soir, un jeu calme ou une histoire passe mieux qu'un jeu qui fait bouger. Pou
 
 La plupart de ces jeux se font sans rien. Mais si tu veux aller plus loin, [D'ici là](https://play.google.com/store/apps/details?id=com.dicila.app) propose, avec Plus, de dessiner ensemble à distance : une même feuille sur vos deux téléphones, où chacun dessine à son tour. Il y a aussi des jeux de plateau à deux, avec les règles intégrées : morpion, 4 à la suite, mémoire et dames. Chacun joue sur son écran, et vous voyez les coups de l'autre en direct.
 
-Le téléphone de ton enfant n'a rien à installer : il ouvre simplement un lien. Pas de compte à créer, pas de publicité.
+Le téléphone de ton enfant n'a rien à installer : il ouvre simplement un lien. Pas de compte à créer, pas de publicité. Pour savoir ce que ça change par rapport à WhatsApp, voir [Garder le lien avec son enfant à distance : WhatsApp suffit-il ?](whatsapp-garder-lien-enfant-distance.html)
 
 Et si tu manques d'idées de jeux, la version gratuite te propose une idée d'appel par semaine selon l'âge de ton enfant ; Plus en propose une chaque soir. Les 14 premiers jours de Plus sont offerts à l'installation, sans carte bancaire.
