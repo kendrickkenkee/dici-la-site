@@ -54,6 +54,8 @@ C'est souvent le plus dur, pour lui comme pour toi.
 4. **Laisse-lui quelque chose** : un mot, un dessin, un petit objet à toi qu'il gardera jusqu'à la prochaine fois.
 5. **Fais court au moment de partir.** Un au revoir long et triste est plus difficile pour un enfant qu'un au revoir tendre et rapide.
 
+Et si les premiers appels après ton départ finissent en larmes, c'est courant : on en parle dans [Mon enfant pleure au téléphone](enfant-pleure-au-telephone.html).
+
 > **À retenir :** les retrouvailles parfaites n'existent pas. Ce qui compte, c'est que ton enfant sente que tu es content de le voir, que tu ne le juges pas pour ses humeurs, et que le lien continue après ton départ.
 
 ## Arriver aux retrouvailles avec tout en tête
